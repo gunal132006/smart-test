@@ -1,0 +1,1 @@
+-- Initial users are seeded programmatically via DataSeeder for cross-database compatibility (H2 & PostgreSQL).
